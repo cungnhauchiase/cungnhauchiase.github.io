@@ -108,7 +108,7 @@
                     </div>
                 </div>
                 
-                <button onclick="openBottomSheet()" aria-label="Mở mã QR" title="Mã QR chia sẻ" class="absolute bottom-0 right-0 translate-x-1 translate-y-1 w-10 h-10 rounded-full bg-white text-[#17a800] shadow-md border border-[#17a800]/25 flex items-center justify-center hover:scale-110 active:scale-95 transition-transform z-10">
+                <button type="button" onclick="openBottomSheet()" aria-label="Mở mã QR" title="Mã QR chia sẻ" class="absolute bottom-0 right-0 translate-x-1 translate-y-1 w-10 h-10 rounded-full bg-white text-[#17a800] shadow-md border border-[#17a800]/25 flex items-center justify-center hover:scale-110 active:scale-95 transition-transform z-10">
                     <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M2.91727 5.83341V3.75008C2.91727 3.28984 3.29037 2.91675 3.75061 2.91675H5.83394M17.1673 13.7501V15.8334C17.1673 16.2937 16.7942 16.6667 16.3339 16.6667H14.2506M17.1673 5.83341V3.75008C17.1673 3.28984 16.7942 2.91675 16.3339 2.91675H14.2506M2.91727 13.7501V15.8334C2.91727 16.2937 3.29037 16.6667 3.75061 16.6667H5.83394M6.66727 6.25008H7.50061V7.08341H6.66727V6.25008ZM5.83394 4.58341H8.33394C8.79418 4.58341 9.16727 4.95651 9.16727 5.41675V7.91675C9.16727 8.37698 8.79418 8.75008 8.33394 8.75008H5.83394C5.3737 8.75008 5.00061 8.37698 5.00061 7.91675V5.41675C5.00061 4.95651 5.3737 4.58341 5.83394 4.58341ZM12.5006 6.25008H13.3339V7.08341H12.5006V6.25008ZM10.8339 10.4167H11.6673V11.2501H10.8339V10.4167ZM14.1673 10.4167H15.0006V11.2501H14.1673V10.4167ZM14.1673 13.7501H15.0006V14.5834H14.1673V13.7501ZM10.8339 13.7501H11.6673V14.5834H10.8339V13.7501ZM12.5006 12.0834H13.3339V12.9167H12.5006V12.0834ZM11.6673 4.58341H14.1673C14.6275 4.58341 15.0006 4.95651 15.0006 5.41675V7.91675C15.0006 8.37698 14.6275 8.75008 14.1673 8.75008H11.6673C11.207 8.75008 10.8339 8.37698 10.8339 7.91675V5.41675C10.8339 4.95651 11.207 4.58341 11.6673 4.58341ZM6.66727 12.0834H7.50061V12.9167H6.66727V12.0834ZM5.83394 10.4167H8.33394C8.79418 10.4167 9.16727 10.7898 9.16727 11.2501V13.7501C9.16727 14.2103 8.79418 14.5834 8.33394 14.5834H5.83394C5.3737 14.5834 5.00061 14.2103 5.00061 13.7501V11.2501C5.00061 10.7898 5.3737 10.4167 5.83394 10.4167Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
                     </svg>
@@ -130,9 +130,8 @@
                 Cùng bạn chăm sóc <strong class="font-bold text-[#17a800]">Sức khỏe</strong> và vững vàng <strong class="font-bold text-[#17a800]">Tài chính</strong> cho cả gia đình!
             </p>
 
-            <!-- 3-Column Quick Connect Bar -->
+            <!-- 3-Column Quick Connect Bar (No target="_blank" to avoid popup blocker) -->
             <div class="grid grid-cols-3 gap-2.5">
-                <!-- Phone -->
                 <a href="tel:0949648460" class="quick-action flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl text-slate-700">
                     <div class="h-10 w-10 rounded-full bg-[#17a800]/10 text-[#17a800] flex items-center justify-center mb-1.5">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -142,16 +141,14 @@
                     <span class="text-xs font-semibold text-slate-800">Gọi điện</span>
                 </a>
 
-                <!-- Zalo -->
-                <a href="https://zalo.me/0949648460" target="_blank" class="quick-action flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl text-slate-700">
+                <a href="https://zalo.me/0949648460" class="quick-action flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl text-slate-700">
                     <div class="h-10 w-10 rounded-full bg-blue-50 text-[#0068FF] flex items-center justify-center mb-1.5 font-extrabold text-xs tracking-tight">
                         Zalo
                     </div>
                     <span class="text-xs font-semibold text-slate-800">Chat Zalo</span>
                 </a>
 
-                <!-- Facebook -->
-                <a href="https://www.facebook.com/phantram.chiase" target="_blank" class="quick-action flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl text-slate-700">
+                <a href="https://www.facebook.com/phantram.chiase" class="quick-action flex flex-col items-center justify-center py-2.5 px-2 rounded-2xl text-slate-700">
                     <div class="h-10 w-10 rounded-full bg-[#1877F2]/10 text-[#1877F2] flex items-center justify-center mb-1.5">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                             <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
@@ -162,7 +159,7 @@
             </div>
         </section>
 
-        <!-- SERVICES & GIFTS SECTION -->
+        <!-- SERVICES & GIFTS SECTION (No target="_blank" to avoid popup blocker) -->
         <section class="mb-8 w-full">
             <div class="text-center mb-5">
                 <h2 class="inline-flex items-center gap-2 font-extrabold text-lg text-[#17a800] tracking-wide uppercase">
@@ -176,7 +173,7 @@
             <div class="grid grid-cols-2 gap-3.5">
                 
                 <!-- Card 1: Red Theme (#dc2626) -->
-                <a href="https://forms.gle/vzKJN6bdJuVkH6br8" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-red-600">
+                <a href="https://forms.gle/vzKJN6bdJuVkH6br8" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-red-600">
                     <div class="relative aspect-video w-full overflow-hidden bg-red-50">
                         <div class="badge-pulse relative inline-flex items-center gap-1 absolute top-2 left-2 bg-red-600 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full shadow z-10">
                             <svg class="w-2.5 h-2.5 text-yellow-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.381z" clip-rule="evenodd"></path></svg>
@@ -196,7 +193,7 @@
                 </a>
 
                 <!-- Card 2: Brand Green Theme (#17a800) -->
-                <a href="https://forms.gle/vzKJN6bdJuVkH6br8" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#17a800]">
+                <a href="https://forms.gle/vzKJN6bdJuVkH6br8" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#17a800]">
                     <div class="relative aspect-video w-full overflow-hidden bg-green-50">
                         <div class="badge-pulse relative inline-flex items-center gap-1 absolute top-2 left-2 bg-[#17a800] text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full shadow z-10">
                             <svg class="w-2.5 h-2.5 text-yellow-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.381z" clip-rule="evenodd"></path></svg>
@@ -216,7 +213,7 @@
                 </a>
 
                 <!-- Card 3: Social Blue Theme (#008ACD) -->
-                <a href="https://forms.gle/uWW1LPebY3WbwrGbA" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#008ACD]">
+                <a href="https://forms.gle/uWW1LPebY3WbwrGbA" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#008ACD]">
                     <div class="relative aspect-video w-full overflow-hidden bg-sky-50">
                         <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEcMcs1Zz7FzmZKkB6rqUAQFAEzqqnFCnSjTW9AJyH5-kv6xbfGNc0mGf1QP8FaztCx_E4bTFdNEz_Lim2xNFogQCB7gkjtUCkY09m5VYjzWJOxTly2BJgrnbYq7Krwm8n15OU7YdWJMhKUio92nIZwPf0GHRh_SuF5znX7AAlPcsd4o_LOEc4_BNtTJF1/s1600/Dang-ky-mua-BHYT.png" alt="Đăng ký mua bảo hiểm y tế" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -232,7 +229,7 @@
                 </a>
 
                 <!-- Card 4: Social Blue Theme (#008ACD) -->
-                <a href="https://forms.gle/uWW1LPebY3WbwrGbA" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#008ACD]">
+                <a href="https://forms.gle/uWW1LPebY3WbwrGbA" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#008ACD]">
                     <div class="relative aspect-video w-full overflow-hidden bg-sky-50">
                         <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi631aBqZQOFoejcNnnBES_ccR9uDjUe8bqCHefqI8fKU8W7mhTyNTc8HCCKww-bF_4gDVLEH01xZsCTyNkFmLlUNougQqTcbjmnuM8bhr2oSbAIMsNyEXMqUwa4YkJPQTQapzc8NuKzbot7bbmiJSMdME67m47KR0dQQJC9RZhD5wWIomMx2UqPuzooeZM/s1600/Dang-ky-mua-BHXH.png" alt="Đăng ký mua bảo hiểm xã hội" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -248,7 +245,7 @@
                 </a>
 
                 <!-- Card 5: Brand Green Theme (#17a800) -->
-                <a href="https://forms.gle/uWW1LPebY3WbwrGbA" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#17a800]">
+                <a href="https://forms.gle/uWW1LPebY3WbwrGbA" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#17a800]">
                     <div class="relative aspect-video w-full overflow-hidden bg-green-50">
                         <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgV0tQlNREuo7Wjw7PMBoRFTVv-k1OJPpQgHlQ_NLZb0U5T5pFBbJlSu7d3GCn6hZ3sHYBMdHcLI3OR_gGjeppeQrLsD0ZpQ_9Ubg1UrxYKBkjljBNlm12QE1O7uiScGkJcTa-BVl0bym38Vq2GA3X47b8InKTTEZC-s_OQdJMs8w8dlLWwiD0_3PwCchvd/s1600/Tuyen-DL-CTV-BHNT.png" alt="Tư vấn mua Bảo hiểm nhân thọ/ xe ôtô" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -264,7 +261,7 @@
                 </a>
 
                 <!-- Card 6: Brand Green Theme (#17a800) -->
-                <a href="https://forms.gle/fizeQkYvK9djL3wq5" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#17a800]">
+                <a href="https://forms.gle/fizeQkYvK9djL3wq5" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#17a800]">
                     <div class="relative aspect-video w-full overflow-hidden bg-green-50">
                         <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh1aXt9GiQ5ipSH5ibicJDfoJl4Y3lA0TOIonn8TmfoOnaECz70UVqrYU7JqAhjpfXPAETXq1ix4NfzS619HWcPVR5AXYcxZmuHcFdbH76EVsnlRzeVugA-J1HqwPtgEgg63VnsbvdbpMjPochg1mxbBwJlpZ2c6UmURcmGZIgs4cRN0ohLICIVJr9cvMr/s1600/Tuyen-DL-CTV-BHPNT.png" alt="Tuyển Đại lý/CTV Bảo hiểm phi nhân thọ" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                     </div>
@@ -280,7 +277,7 @@
                 </a>
 
                 <!-- Card 7: Gift Amber/Gold Theme (#ffab0c) -->
-                <a href="https://forms.gle/PNAF5AHbxYiFgXiX9" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#ffab0c]">
+                <a href="https://forms.gle/PNAF5AHbxYiFgXiX9" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#ffab0c]">
                     <div class="relative aspect-video w-full overflow-hidden bg-amber-50">
                         <span class="absolute top-2 left-2 bg-[#ffab0c] text-slate-900 text-[9px] font-extrabold px-2 py-0.5 rounded-full shadow z-10">
                             QUÀ TẶNG
@@ -299,7 +296,7 @@
                 </a>
 
                 <!-- Card 8: Gift Amber/Gold Theme (#ffab0c) -->
-                <a href="https://forms.gle/PNAF5AHbxYiFgXiX9" target="_blank" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#ffab0c]">
+                <a href="https://forms.gle/PNAF5AHbxYiFgXiX9" class="service-card rounded-2xl overflow-hidden group flex flex-col h-full border-b-[3px] border-b-[#ffab0c]">
                     <div class="relative aspect-video w-full overflow-hidden bg-amber-50">
                         <span class="absolute top-2 left-2 bg-[#ffab0c] text-slate-900 text-[9px] font-extrabold px-2 py-0.5 rounded-full shadow z-10">
                             QUÀ TẶNG
@@ -334,7 +331,7 @@
             </div>
         </section>
 
-        <!-- FLOATING SAVE CONTACT BUTTON (Generates Real .vcf vCard) -->
+        <!-- FLOATING SAVE CONTACT BUTTON -->
         <div class="fixed bottom-5 left-1/2 -translate-x-1/2 max-w-md w-full px-4 z-20">
             <button type="button" onclick="downloadVCard()" class="w-full py-3.5 rounded-full font-bold text-[16px] text-white shadow-[0_10px_25px_rgba(23,168,0,0.35)] bg-gradient-to-r from-[#17a800] via-[#1fc404] to-[#17a800] hover:brightness-105 active:scale-95 transition-all flex items-center justify-center gap-2">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -354,7 +351,7 @@
                 <div class="px-5 py-4 border-b border-slate-100 flex items-center justify-between">
                     <div class="w-8"></div>
                     <h3 class="text-base font-bold text-slate-800">Mã QR Name Card</h3>
-                    <button onclick="closeBottomSheet()" class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-500 hover:bg-slate-200 transition-colors">
+                    <button type="button" onclick="closeBottomSheet()" class="w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 text-slate-500 hover:bg-slate-200 transition-colors">
                         <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6L18 18"/>
                         </svg>
@@ -362,20 +359,20 @@
                 </div>
 
                 <div class="p-6 flex flex-col items-center">
-                    <div class="p-3.5 bg-white border-2 border-[#17a800]/20 rounded-2xl shadow-sm mb-2">
-                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://bio.biznet.com.vn/0949648460" alt="QR Code" class="w-48 h-48">
+                    <div class="p-3 bg-white border-2 border-[#17a800]/20 rounded-2xl shadow-sm mb-2">
+                        <img id="qrImage" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpXINIuJKfqiw9pn7nb-jvyiiBFMYf8S5Tt7N2UVd-4ADQlSFT3kNp5AxNL4rolLrASJwzF5XM4uagBaVQe9Ftm_TBsPE3WRilAeaUpdSknn3iCM7Mv2iPNUYuXxtBw-K9fn9qXp4rTzdVX4fYiLk5rCtVOUTbraZ0jX0UJIklzYL5p1pSolGMDGu6K7Ej/s1600/QR-code.png" alt="Mã QR Phan Thị Bích Trâm" class="w-56 h-32 object-contain">
                     </div>
                     <p class="text-slate-500 text-xs font-semibold mb-5">0949648460 • Phan Thị Bích Trâm</p>
 
                     <div class="flex items-center w-full gap-3 mb-5">
-                        <button onclick="copyLink()" class="flex-1 flex items-center justify-center gap-2 py-3 border-2 border-[#17a800] text-[#17a800] rounded-full font-semibold text-sm hover:bg-green-50 transition-colors">
+                        <button type="button" onclick="copyLink()" class="flex-1 flex items-center justify-center gap-2 py-3 border-2 border-[#17a800] text-[#17a800] rounded-full font-semibold text-sm hover:bg-green-50 transition-colors">
                             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
                             </svg>
                             Sao chép link
                         </button>
                         
-                        <a href="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=https://bio.biznet.com.vn/0949648460" download="QR-Phan-Thi-Bich-Tram.png" target="_blank" onclick="showMessage('Đang mở ảnh mã QR...')" class="flex-1 flex items-center justify-center gap-2 py-3 bg-[#17a800] text-white rounded-full font-semibold text-sm hover:bg-[#148f00] shadow-md transition-colors">
+                        <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpXINIuJKfqiw9pn7nb-jvyiiBFMYf8S5Tt7N2UVd-4ADQlSFT3kNp5AxNL4rolLrASJwzF5XM4uagBaVQe9Ftm_TBsPE3WRilAeaUpdSknn3iCM7Mv2iPNUYuXxtBw-K9fn9qXp4rTzdVX4fYiLk5rCtVOUTbraZ0jX0UJIklzYL5p1pSolGMDGu6K7Ej/s1600/QR-code.png" download="QR-Phan-Thi-Bich-Tram.png" onclick="showMessage('Đang tải mã QR...')" class="flex-1 flex items-center justify-center gap-2 py-3 bg-[#17a800] text-white rounded-full font-semibold text-sm hover:bg-[#148f00] shadow-md transition-colors">
                             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
                             </svg>
